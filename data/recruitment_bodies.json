@@ -1,0 +1,21 @@
+[
+  {"code": "IBPS", "name": "Institute of Banking Personnel Selection", "official_website": "https://www.ibps.in/", "careers_url": "https://www.ibps.in/", "official_domains": ["ibps.in"]},
+  {"code": "SBI", "name": "State Bank of India", "official_website": "https://sbi.co.in/", "careers_url": "https://sbi.co.in/web/careers", "official_domains": ["sbi.co.in"]},
+  {"code": "RBI", "name": "Reserve Bank of India", "official_website": "https://www.rbi.org.in/", "careers_url": "https://opportunities.rbi.org.in/", "official_domains": ["rbi.org.in"]},
+  {"code": "NABARD", "name": "National Bank for Agriculture and Rural Development", "official_website": "https://www.nabard.org/", "careers_url": "https://www.nabard.org/", "official_domains": ["nabard.org"]},
+  {"code": "SIDBI", "name": "Small Industries Development Bank of India", "official_website": "https://www.sidbi.in/", "careers_url": "https://www.sidbi.in/en/careers", "official_domains": ["sidbi.in"]},
+  {"code": "SEBI", "name": "Securities and Exchange Board of India", "official_website": "https://www.sebi.gov.in/", "careers_url": "https://www.sebi.gov.in/", "official_domains": ["sebi.gov.in"]},
+  {"code": "EPFO", "name": "Employees' Provident Fund Organisation", "official_website": "https://www.epfindia.gov.in/", "careers_url": "https://www.epfindia.gov.in/", "official_domains": ["epfindia.gov.in"]},
+  {"code": "PFRDA", "name": "Pension Fund Regulatory and Development Authority", "official_website": "https://www.pfrda.org.in/", "careers_url": "https://www.pfrda.org.in/", "official_domains": ["pfrda.org.in"]},
+  {"code": "IFSCA", "name": "International Financial Services Centres Authority", "official_website": "https://ifsca.gov.in/", "careers_url": "https://ifsca.gov.in/", "official_domains": ["ifsca.gov.in"]},
+  {"code": "IRDAI", "name": "Insurance Regulatory and Development Authority of India", "official_website": "https://irdai.gov.in/", "careers_url": "https://irdai.gov.in/", "official_domains": ["irdai.gov.in"]},
+  {"code": "LIC", "name": "Life Insurance Corporation of India", "official_website": "https://licindia.in/", "careers_url": "https://licindia.in/", "official_domains": ["licindia.in"]},
+  {"code": "NIACL", "name": "The New India Assurance Company Limited", "official_website": "https://www.newindia.co.in/", "careers_url": "https://www.newindia.co.in/", "official_domains": ["newindia.co.in"]},
+  {"code": "UIIC", "name": "United India Insurance Company Limited", "official_website": "https://uiic.co.in/", "careers_url": "https://uiic.co.in/", "official_domains": ["uiic.co.in"]},
+  {"code": "OICL", "name": "The Oriental Insurance Company Limited", "official_website": "https://orientalinsurance.org.in/", "careers_url": "https://orientalinsurance.org.in/", "official_domains": ["orientalinsurance.org.in"]},
+  {"code": "GIC", "name": "General Insurance Corporation of India", "official_website": "https://www.gicre.in/", "careers_url": "https://www.gicre.in/", "official_domains": ["gicre.in"]},
+  {"code": "AIC", "name": "Agriculture Insurance Company of India Limited", "official_website": "https://www.aicofindia.com/", "careers_url": "https://www.aicofindia.com/", "official_domains": ["aicofindia.com"]},
+  {"code": "EXIM", "name": "Export-Import Bank of India", "official_website": "https://www.eximbankindia.in/", "careers_url": "https://www.eximbankindia.in/", "official_domains": ["eximbankindia.in"]},
+  {"code": "NHB", "name": "National Housing Bank", "official_website": "https://www.nhb.org.in/", "careers_url": "https://www.nhb.org.in/", "official_domains": ["nhb.org.in"]},
+  {"code": "IFCI", "name": "IFCI Limited", "official_website": "https://www.ifciltd.com/", "careers_url": "https://www.ifciltd.com/", "official_domains": ["ifciltd.com"]}
+]

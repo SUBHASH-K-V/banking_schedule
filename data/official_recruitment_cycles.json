@@ -1,0 +1,80 @@
+[
+  {
+    "body_code": "RBI",
+    "title": "Officers in Grade B (DR) — General/DEPR/DSIM",
+    "recruitment_year": "2026",
+    "notification_status": "officially_announced",
+    "official_source_url": "https://opportunities.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=4997",
+    "official_notification_url": "https://opportunities.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=4997",
+    "notification_date": "2026-04-29",
+    "selection_process": "Phase I and Phase II examinations, as specified in the official notice.",
+    "eligibility": "Eligibility conditions are specified in the official RBI notification.",
+    "milestones": [
+      {"code": "application_open", "label": "Application opens", "starts_on": "2026-04-29", "date_confidence": "official_confirmed"},
+      {"code": "application_close", "label": "Application closes", "starts_on": "2026-05-20", "date_confidence": "official_confirmed"},
+      {"code": "general_phase_1", "label": "General Cadre Phase I examination", "starts_on": "2026-06-13", "date_confidence": "official_confirmed"},
+      {"code": "depr_dsim_phase_1", "label": "DEPR/DSIM Phase I examination", "starts_on": "2026-06-14", "date_confidence": "official_confirmed"},
+      {"code": "general_phase_2", "label": "General Cadre Phase II examination", "starts_on": "2026-07-25", "date_confidence": "official_confirmed"},
+      {"code": "depr_dsim_phase_2", "label": "DEPR/DSIM Phase II examination", "starts_on": "2026-07-26", "date_confidence": "official_confirmed"}
+    ]
+  },
+  {
+    "body_code": "RBI",
+    "title": "Assistant",
+    "recruitment_year": "2025",
+    "notification_status": "officially_announced",
+    "official_source_url": "https://opportunities.rbi.org.in/scripts/bs_viewcontent.aspx?Id=4912",
+    "official_notification_url": "https://opportunities.rbi.org.in/scripts/bs_viewcontent.aspx?Id=4912",
+    "notification_date": "2026-02-16",
+    "selection_process": "Preliminary examination, Main examination, and Language Proficiency Test.",
+    "eligibility": "Eligibility conditions are specified in the official RBI notification.",
+    "milestones": [
+      {"code": "application_window", "label": "Application window", "starts_on": "2026-02-16", "ends_on": "2026-03-08", "date_confidence": "official_confirmed"},
+      {"code": "preliminary_exam", "label": "Preliminary examination", "starts_on": "2026-04-11", "date_confidence": "official_tentative", "description": "The official notification labels this examination schedule tentative."},
+      {"code": "main_exam", "label": "Main examination", "starts_on": "2026-06-07", "date_confidence": "official_tentative", "description": "The official notification labels this examination schedule tentative."}
+    ]
+  },
+  {
+    "body_code": "NABARD",
+    "title": "Development Assistant / Development Assistant (Hindi)",
+    "recruitment_year": "2026",
+    "notification_status": "officially_announced",
+    "official_source_url": "https://www.nabard.org/auth/writereaddata/CareerNotices/1701263549Final%20Advertisement%20DA%2CDA%28H%29%20-%202026.pdf?csrt=2022040321524923497",
+    "official_notification_url": "https://www.nabard.org/auth/writereaddata/CareerNotices/1701263549Final%20Advertisement%20DA%2CDA%28H%29%20-%202026.pdf?csrt=2022040321524923497",
+    "selection_process": "Phase I (Preliminary) online examination and Phase II (Main) online examination.",
+    "eligibility": "Eligibility conditions are specified in the official NABARD advertisement.",
+    "milestones": [
+      {"code": "application_window", "label": "Application and fee-payment window", "starts_on": "2026-01-17", "ends_on": "2026-02-03", "date_confidence": "official_confirmed"},
+      {"code": "phase_1", "label": "Phase I (Preliminary) online examination", "starts_on": "2026-02-21", "date_confidence": "official_confirmed"},
+      {"code": "phase_2", "label": "Phase II (Main) online examination", "starts_on": "2026-04-12", "date_confidence": "official_confirmed"}
+    ]
+  },
+  {
+    "body_code": "IBPS",
+    "title": "CRP PO/MT-XVI",
+    "recruitment_year": "2027-28",
+    "notification_status": "officially_announced",
+    "official_source_url": "https://www.ibps.in/wp-content/uploads/PO_SPL_Combined_Window_CRP-XVI.pdf",
+    "official_notification_url": "https://www.ibps.in/wp-content/uploads/PO_SPL_Combined_Window_CRP-XVI.pdf",
+    "notification_date": "2026-07-01",
+    "selection_process": "Preliminary and Main online examinations, Personality Test, and interview.",
+    "eligibility": "Minimum eligibility is specified in the official IBPS notification.",
+    "milestones": [
+      {"code": "application_window", "label": "Online registration and fee payment window", "starts_on": "2026-07-01", "ends_on": "2026-07-21", "date_confidence": "official_confirmed"}
+    ]
+  },
+  {
+    "body_code": "IBPS",
+    "title": "CRP SPL-XVI",
+    "recruitment_year": "2027-28",
+    "notification_status": "officially_announced",
+    "official_source_url": "https://www.ibps.in/wp-content/uploads/PO_SPL_Combined_Window_CRP-XVI.pdf",
+    "official_notification_url": "https://www.ibps.in/wp-content/uploads/PO_SPL_Combined_Window_CRP-XVI.pdf",
+    "notification_date": "2026-07-01",
+    "selection_process": "Preliminary and Main online examinations and interview, as applicable.",
+    "eligibility": "Minimum eligibility is specified in the official IBPS notification.",
+    "milestones": [
+      {"code": "application_window", "label": "Online registration and fee payment window", "starts_on": "2026-07-01", "ends_on": "2026-07-21", "date_confidence": "official_confirmed"}
+    ]
+  }
+]

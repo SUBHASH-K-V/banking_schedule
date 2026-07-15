@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>BAOS Dashboard</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="/static/dashboard.css" rel="stylesheet">
+  </head>
+  <body class="bg-body-tertiary">
+    <nav class="navbar navbar-dark bg-primary shadow-sm">
+      <div class="container"><span class="navbar-brand mb-0 h1">Banking Aspirant OS</span><span class="text-white-50">As of {{ snapshot.as_of }}</span></div>
+    </nav>
+    <main class="container py-4">
+      <div class="row g-3 mb-4">
+        <div class="col-md-3"><div class="card metric-card h-100"><div class="card-body"><div class="metric-label">Recruitment cycles</div><div class="metric-value">{{ snapshot.recruitment_cycle_count }}</div></div></div></div>
+        <div class="col-md-3"><div class="card metric-card h-100"><div class="card-body"><div class="metric-label">Official sources</div><div class="metric-value">{{ snapshot.official_source_count }}</div></div></div></div>
+        <div class="col-md-3"><div class="card metric-card h-100"><div class="card-body"><div class="metric-label">Sources checked</div><div class="metric-value">{{ snapshot.successfully_checked_source_count }}</div></div></div></div>
+        <div class="col-md-3"><div class="card metric-card h-100"><div class="card-body"><div class="metric-label">Planned events</div><div class="metric-value">{{ snapshot.total_planned_events }}</div></div></div></div>
+      </div>
+      <div class="row g-4">
+        <section class="col-lg-7">
+          <div class="card shadow-sm h-100"><div class="card-header">Recruitment tracker</div><div class="table-responsive"><table class="table table-hover mb-0"><thead><tr><th>Body</th><th>Recruitment</th><th>Year</th><th>Status</th></tr></thead><tbody>
+            {% for cycle in snapshot.recruitment_cycles %}<tr><td>{{ cycle.body_code }}</td><td>{% if cycle.official_notification_url %}<a href="{{ cycle.official_notification_url }}" rel="noopener">{{ cycle.title }}</a>{% else %}{{ cycle.title }}{% endif %}</td><td>{{ cycle.recruitment_year or "—" }}</td><td><span class="badge text-bg-primary">{{ cycle.notification_status }}</span></td></tr>{% else %}<tr><td colspan="4" class="text-muted">No verified recruitment cycles yet.</td></tr>{% endfor %}
+          </tbody></table></div></div>
+        </section>
+        <section class="col-lg-5">
+          <div class="card shadow-sm h-100"><div class="card-header">Certification tracker</div><div class="card-body p-0"><ul class="list-group list-group-flush">
+            {% for certification in snapshot.certifications %}<li class="list-group-item"><div class="d-flex justify-content-between"><strong>{{ certification.code }}</strong><span class="badge text-bg-secondary">{{ certification.progress_status }}</span></div><small class="text-muted">{{ certification.official_schedule_status.replace("_", " ") }}{% if certification.target_date %} · Target {{ certification.target_date }}{% endif %}</small></li>{% else %}<li class="list-group-item text-muted">No certification tracks seeded.</li>{% endfor %}
+          </ul></div></div>
+        </section>
+        <section class="col-lg-7">
+          <div class="card shadow-sm"><div class="card-header">Upcoming events</div><div class="list-group list-group-flush">
+            {% for event in snapshot.upcoming_events %}<div class="list-group-item d-flex gap-3"><time class="event-date">{{ event.date }}</time><div><div>{{ event.summary }}</div><small class="text-muted text-uppercase">{{ event.calendar }} · {{ event.status }}</small></div></div>{% else %}<div class="list-group-item text-muted">No future events in the selected planning horizon.</div>{% endfor %}
+          </div></div>
+        </section>
+        <section class="col-lg-5">
+          <div class="card shadow-sm"><div class="card-header">Calendar coverage</div><ul class="list-group list-group-flush">
+            {% for name, count in calendar_counts %}<li class="list-group-item d-flex justify-content-between"><span>{{ name.replace("_", " ").title() }}</span><span class="badge text-bg-primary rounded-pill">{{ count }}</span></li>{% else %}<li class="list-group-item text-muted">Generate a plan to populate this section.</li>{% endfor %}
+          </ul></div>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>

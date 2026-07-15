@@ -1,0 +1,30 @@
+[
+  {
+    "code": "JAIIB",
+    "name": "Junior Associate of the Indian Institute of Bankers",
+    "provider": "Indian Institute of Banking and Finance",
+    "official_website": "https://www.iibf.org.in/",
+    "official_schedule_status": "awaiting_official_notification"
+  },
+  {
+    "code": "CAIIB",
+    "name": "Certified Associate of Indian Institute of Bankers",
+    "provider": "Indian Institute of Banking and Finance",
+    "official_website": "https://www.iibf.org.in/",
+    "official_schedule_status": "awaiting_official_notification"
+  },
+  {
+    "code": "NISM",
+    "name": "National Institute of Securities Markets Certifications",
+    "provider": "National Institute of Securities Markets",
+    "official_website": "https://www.nism.ac.in/",
+    "official_schedule_status": "awaiting_official_notification"
+  },
+  {
+    "code": "NCFM",
+    "name": "NSE Academy Certification in Financial Markets",
+    "provider": "National Stock Exchange of India",
+    "official_website": "https://www.nseindia.com/learn/certifications-ncfm",
+    "official_schedule_status": "awaiting_official_notification"
+  }
+]

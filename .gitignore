@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+
+# Local data and runtime output
+data/*.db
+data/*.sqlite*
+data/*.csv
+work/
+outputs/*
+!outputs/.gitkeep
+calendars/*.ics
+releases/*
+!releases/.gitkeep
+
+# Tooling and IDEs
+.env
+.env.*
+!.env.example
+.DS_Store
+.idea/
+.vscode/

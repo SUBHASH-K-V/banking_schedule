@@ -1,0 +1,20 @@
+services:
+  baos:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: baos:local
+    ports:
+      - "8000:8000"
+    environment:
+      BAOS_ENVIRONMENT: production
+      BAOS_LOG_LEVEL: INFO
+      BAOS_DATABASE_URL: sqlite:////var/lib/baos/baos.db
+      BAOS_CALENDAR_DIRECTORY: /var/lib/baos/calendars
+    volumes:
+      - baos-data:/var/lib/baos
+    restart: unless-stopped
+
+volumes:
+  baos-data:
+    name: baos-data
